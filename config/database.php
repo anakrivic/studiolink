@@ -1,9 +1,9 @@
 <?php
 
-$host = "localhost";
-$username = "root";
-$password = "";
-$database = "studiolink";
+$host = "sql102.infinityfree.com";
+$username = "if0_41893846";
+$password = "SDyDRbcy6axkKI";
+$database = "if0_41893846_studiolink";
 
 $conn = mysqli_connect($host, $username, $password, $database);
 

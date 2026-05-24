@@ -35,8 +35,7 @@ require_once "config/database.php";
 
         <?php
 
-        $sql = "SELECT * FROM studios";
-        $result = mysqli_query($conn, $sql);
+        $result = Studio::getAll($conn);
 
         while ($row = mysqli_fetch_assoc($result)) {
 
